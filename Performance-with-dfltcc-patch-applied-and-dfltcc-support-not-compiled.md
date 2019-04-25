@@ -1,5 +1,3 @@
-Performance with dfltcc patch applied and dfltcc support not compiled:
-
 |dataset|plugin|codec|level|raw_size|compressed_size|compress_cpu|compress_wall|decompress_cpu|decompress_wall|
 |-|-|-|-|-|-|-|-|-|-|
 |alice29.txt|zlib|deflate|1|1.000000|1.000000|0.971831|0.971831|0.957143|0.958571|
